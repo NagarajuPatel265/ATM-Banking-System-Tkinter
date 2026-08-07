@@ -1,45 +1,181 @@
-# 🏧 ATM Management System using Python & MySQL
+# 🏦 ATM Banking System (Tkinter)
 
-A professional ATM Management System developed using **Python**, **Tkinter**, and **MySQL**.  
-This project simulates real-world ATM operations with a modern graphical user interface and secure database integration.
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python)
+![Tkinter](https://img.shields.io/badge/GUI-Tkinter-green)
+![MySQL](https://img.shields.io/badge/Database-MySQL-orange)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen)
 
----
-
-# 🚀 Features
-
-✅ User Login Authentication  
-✅ Register New Account  
-✅ Deposit Money  
-✅ Withdraw Money  
-✅ Transfer Money  
-✅ Change PIN  
-✅ Mini Statement  
-✅ Transaction Receipt Window  
-✅ MySQL Database Integration  
-✅ Transaction History Storage  
-✅ Wrong PIN Attempt Blocking  
-✅ PIN Validation  
-✅ Logout System  
-✅ Keyboard Navigation Support  
-✅ Professional Tkinter GUI  
+A desktop-based **ATM Banking System** developed using **Python**, **Tkinter**, and **MySQL**. This application simulates real-world ATM operations such as user authentication, deposits, withdrawals, balance inquiry, fund transfers, PIN changes, and transaction history through an interactive graphical user interface.
 
 ---
 
-# 🛠️ Technologies Used
+## 📌 Features
 
+- 🔐 Secure User Login
+- 👤 User Registration
+- 💰 Deposit Money
+- 💸 Withdraw Money
+- 💳 Balance Inquiry
+- 🔄 Money Transfer
+- 📜 Transaction History (Mini Statement)
+- 🔑 Change ATM PIN
+- 👤 User Profile Management
+- 🗄️ MySQL Database Integration
+- 🖥️ User-Friendly Tkinter GUI
+
+---
+
+## 🛠️ Technologies Used
+
+### Programming Language
 - Python
+
+### GUI Framework
 - Tkinter
+
+### Database
 - MySQL
+
+### Python Modules
+- tkinter
 - mysql-connector-python
+- datetime
+- os
 
 ---
 
-# 📂 Project Structure
+## 📂 Project Structure
 
 ```text
-ATM-Management-System/
+ATM-Banking-System-Tkinter/
 │
-├── atm_full_project.py
+├── database/
+├── images/
+├── models/
+├── utils/
+├── app.py
+├── requirements.txt
 ├── README.md
-├── database.sql
-└── screenshots/
+└── ...
+```
+
+> *The folder structure may vary depending on your project.*
+
+---
+
+## ⚙️ Installation
+
+### 1️⃣ Clone the Repository
+
+```bash
+git clone https://github.com/NagarajuPatel265/ATM-Banking-System-Tkinter.git
+```
+
+### 2️⃣ Navigate to the Project Folder
+
+```bash
+cd ATM-Banking-System-Tkinter
+```
+
+### 3️⃣ Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4️⃣ Configure MySQL
+
+- Install MySQL Server.
+- Create a new database.
+- Import the SQL file provided in the project.
+- Update the database credentials in the Python source code if required.
+
+### 5️⃣ Run the Application
+
+```bash
+python app.py
+```
+
+---
+
+## 💻 Application Modules
+
+- User Login
+- User Registration
+- Dashboard
+- Deposit
+- Withdraw
+- Transfer Money
+- Balance Inquiry
+- Transaction History
+- Change PIN
+- User Profile
+
+---
+
+## 📸 Screenshots
+
+You can add screenshots here after uploading them.
+
+### Login Page
+
+```
+(Add Screenshot Here)
+```
+
+### Dashboard
+
+```
+(Add Screenshot Here)
+```
+
+### Deposit
+
+```
+(Add Screenshot Here)
+```
+
+### Withdraw
+
+```
+(Add Screenshot Here)
+```
+
+---
+
+## 🚀 Future Enhancements
+
+- OTP Verification
+- Email Notifications
+- Password Recovery
+- QR Code Payments
+- Admin Dashboard
+- PDF Bank Statement
+- Fingerprint Authentication
+- Dark Mode
+
+---
+
+## 👨‍💻 Author
+
+**Nagaraju Puppala**
+
+📧 Email: your-email@example.com
+
+🔗 GitHub: https://github.com/NagarajuPatel265
+
+🔗 LinkedIn: https://www.linkedin.com/in/nagaraju-puppala2605
+
+---
+
+## ⭐ Support
+
+If you found this project useful, please consider giving it a **⭐ Star** on GitHub.
+
+It motivates me to build more projects.
+
+---
+
+## 📄 License
+
+This project is developed for educational and learning purposes.
